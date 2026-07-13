@@ -1,0 +1,26 @@
+aqara-a100-wb-bridge (0.1.3) stable; urgency=medium
+
+  * Remove site-specific broker, DID, credential and maintainer data.
+  * Require explicit configuration before enabling the service.
+
+ -- Local Integration Builder <noreply@localhost>  Thu, 01 Jan 1970 00:00:00 +0000
+
+aqara-a100-wb-bridge (0.1.2) stable; urgency=medium
+
+  * Support the stock Wiren Board python3-paho-mqtt 1.5.1 package.
+
+ -- Local Integration Builder <noreply@localhost>  Thu, 01 Jan 1970 00:00:00 +0000
+
+aqara-a100-wb-bridge (0.1.1) stable; urgency=medium
+
+  * Add explicit directory entries required by dpkg during unpack.
+
+ -- Local Integration Builder <noreply@localhost>  Thu, 01 Jan 1970 00:00:00 +0000
+
+aqara-a100-wb-bridge (0.1.0) stable; urgency=medium
+
+  * Initial package with the read-only Aqara A100 to Wiren Board bridge.
+  * Decode door, lock, authentication, alarm, RSSI and Zigbee LQI reports.
+  * Persist last-known state and publish Wiren Board freshness errors.
+
+ -- Local Integration Builder <noreply@localhost>  Thu, 01 Jan 1970 00:00:00 +0000

@@ -1,0 +1,9 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: aqara-a100-wb-bridge
+Source: local
+
+Files: *
+Copyright: 2026 Local Integration Contributors
+License: Proprietary
+ This package was created for local integration of an Aqara A100 lock
+ with a Wiren Board controller. Redistribution terms have not been specified.

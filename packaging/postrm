@@ -1,0 +1,16 @@
+#!/bin/sh
+set -e
+
+if command -v systemctl >/dev/null 2>&1; then
+    if [ "$1" = "remove" ] || [ "$1" = "purge" ]; then
+        systemctl disable aqara-a100-bridge.service >/dev/null 2>&1 || true
+    fi
+    systemctl daemon-reload || true
+fi
+
+if [ "$1" = "purge" ]; then
+    rm -rf /var/lib/aqara-a100-bridge
+fi
+
+exit 0
+

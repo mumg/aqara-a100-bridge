@@ -1,0 +1,16 @@
+{
+  "source": {
+    "host": "REPLACE_WITH_M2_IP",
+    "port": 1883,
+    "did": "lumi.REPLACE_WITH_A100_DID",
+    "client_id": "aqara-a100-source"
+  },
+  "wirenboard": {
+    "host": "127.0.0.1",
+    "port": 1883,
+    "device_id": "aqara_a100",
+    "client_id": "aqara-a100-wb"
+  },
+  "state_file": "/var/lib/aqara-a100-bridge/state.json",
+  "alarm_hold_seconds": 30
+}

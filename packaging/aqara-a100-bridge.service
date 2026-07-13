@@ -1,0 +1,20 @@
+[Unit]
+Description=Aqara A100 to Wiren Board MQTT bridge
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=aqara-a100-bridge
+ExecStart=/usr/bin/python3 /usr/lib/aqara-a100-wb-bridge/aqara_a100_bridge.py --config /etc/aqara-a100-bridge.json
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target
+

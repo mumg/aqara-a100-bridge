@@ -1,0 +1,15 @@
+#!/bin/sh
+set -e
+
+if command -v systemctl >/dev/null 2>&1; then
+    systemctl daemon-reload || true
+    if grep -q 'REPLACE_WITH_' /etc/aqara-a100-bridge.json 2>/dev/null; then
+        systemctl disable aqara-a100-bridge.service >/dev/null 2>&1 || true
+        echo "aqara-a100-wb-bridge: edit /etc/aqara-a100-bridge.json, then enable the service" >&2
+    else
+        systemctl enable aqara-a100-bridge.service >/dev/null 2>&1 || true
+        systemctl restart aqara-a100-bridge.service || true
+    fi
+fi
+
+exit 0
